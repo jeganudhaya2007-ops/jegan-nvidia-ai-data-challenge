@@ -1,6 +1,6 @@
 # Week 1 – Baseline Results (NVIDIA: AI & Data Intelligence)
 
-**Student:** Jegan Udhaya S.  
+**Student:** Jegan Udhaya S. (`7376252BT141`)  
 **Department:** B.Tech Biotechnology (Batch 2025–2029)  
 **Institution:** Bannari Amman Institute of Technology (BIT)  
 **Challenge:** Challenge 3 – AI / technology student programs (Organizer: NVIDIA)
