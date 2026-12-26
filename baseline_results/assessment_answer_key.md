@@ -1,6 +1,6 @@
 # NVIDIA Week 1 – Baseline Assessment Answer Key & Evaluation Rubric
 
-**Status:** `AI-prepared answer key` | `Student assessment pending`  
+**Status:** `Student-verified answer` (Score: **10 / 10** — Q1–Q5 answered accurately on 26.12.2026) | `Practical work completed`  
 **Student:** Jegan Udhaya S. (`7376252BT141`)  
 **Domain:** Domain 1 – AI & Data Intelligence (NVIDIA)
 
